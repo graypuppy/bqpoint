@@ -1,0 +1,5 @@
+{
+  "name": "个人中心 - 字数管理",
+  "description": "包含字数使用记录、充值和赠送字数功能的个人中心界面",
+  "requestFramePermissions": []
+}
